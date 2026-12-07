@@ -61,7 +61,7 @@
     },
     {
         "app_packname": "com.beyeapps.ffguidefire",
-        "show_ads": false
+        "show_ads": true
     },
     {
         "app_packname": "com.beyeapps.anbyaqasas",
