@@ -77,6 +77,6 @@
     },
     {
         "app_packname": "com.beyeapps.vvv",
-        "show_ads": true
+        "show_ads": false
     }
 ]
